@@ -44,6 +44,7 @@ function localResourcePath(raw, htmlFile) {
     value = url.pathname;
   }
   value = value.replace(/^\/?today-weather\//, '').replace(/^\//, '');
+  try { value = decodeURIComponent(value); } catch { return null; }
   if (!value) return null;
   return value.startsWith('images/') || value.startsWith('assets/') || value.startsWith('data/')
     ? resolve(ROOT, value)
@@ -57,11 +58,12 @@ let missingResources = [];
 
 for (const file of htmlFiles) {
   const html = readFileSync(file, 'utf8');
-  for (const match of html.matchAll(/<img\b[^>]*\b(?:src|data-src)=["']([^"']+)["']/gi)) {
-    const target = localResourcePath(match[1], file);
+  for (const match of html.matchAll(/<img\b[^>]*\b(?:src|data-src)=(?:"([^"]+)"|'([^']+)')/gi)) {
+    const raw = match[1] ?? match[2];
+    const target = localResourcePath(raw, file);
     if (!target) continue;
     imageReferences++;
-    if (!existsSync(target) || !statSync(target).isFile()) missingImages.push(relative(ROOT, file) + ' -> ' + match[1]);
+    if (!existsSync(target) || !statSync(target).isFile()) missingImages.push(relative(ROOT, file) + ' -> ' + raw);
   }
   for (const match of html.matchAll(/<(?:script|link)\b[^>]*\b(?:src|href)=["']([^"']+)["']/gi)) {
     const raw = match[1];
