@@ -44,6 +44,7 @@ function localResourcePath(raw, htmlFile) {
     value = url.pathname;
   }
   value = value.replace(/^\/?today-weather\//, '').replace(/^\//, '');
+  try { value = decodeURIComponent(value); } catch { return null; }
   if (!value) return null;
   return value.startsWith('images/') || value.startsWith('assets/') || value.startsWith('data/')
     ? resolve(ROOT, value)
