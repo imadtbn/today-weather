@@ -29,13 +29,27 @@ test('every configured world-capital image path resolves to a real file', () => 
   }
 });
 
-test('all manually uploaded world-capital photos are discovered despite filename differences', () => {
+test('all manually uploaded world-capital photos are discovered and resolve to an existing preferred image', () => {
   for (const filename of uploadedCapitalImages) {
+    const uploadedPath = join(ROOT, 'images', filename);
     assert.ok(imageFiles.includes(filename), `Expected uploaded file images/${filename}`);
+    assert.ok(existsSync(uploadedPath), `Uploaded image does not exist: images/${filename}`);
+
     const stem = filename.replace(/\.[^.]+$/, '');
     const city = cities.find(item => normalizeImageName(item.slug) === normalizeImageName(stem));
-    assert.ok(city, `No world-capital record matches ${filename}`);
-    assert.equal(resolveCityImage(city, imageFiles), 'images/' + filename, `Resolver failed for ${filename}`);
+    assert.ok(city, `No world-capital record matches uploaded image ${filename}`);
+
+    const resolved = resolveCityImage(city, imageFiles);
+    assert.ok(resolved, `Resolver did not find an image for ${city.slug}`);
+    assert.ok(existsSync(join(ROOT, resolved)), `Resolved image does not exist for ${city.slug}: ${resolved}`);
+
+    const resolvedFilename = resolved.split('/').pop();
+    const resolvedStem = resolvedFilename.replace(/\.[^.]+$/, '');
+    assert.ok(
+      normalizeImageName(resolvedStem) === normalizeImageName(stem),
+      `Resolved image name does not match ${city.slug}: ${resolved}`
+    );
+    assert.match(resolvedFilename, /\.(?:avif|gif|jpe?g|png|webp)$/i);
   }
 });
 
