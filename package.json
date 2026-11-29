@@ -2,7 +2,7 @@
   "name": "today-weather-quality",
   "private": true,
   "scripts": {
-    "build:seo": "node --test tests/world-capital-images.test.cjs && node scripts/generate-city-pages.mjs",
+    "build:seo": "node --test tests/world-capital-images.test.mjs && node scripts/generate-city-pages.mjs",
     "validate": "npm run build:seo && npm run test:city-weather-api && npm run test:specialized-weather && npm run test:primary-weather && node scripts/validate-site.mjs && node scripts/audit-resources.mjs",
     "verify:published-communes": "node scripts/verify-published-communes.mjs",
     "test:e2e": "npm run build:seo && npm run test:city-weather-api && playwright test",
