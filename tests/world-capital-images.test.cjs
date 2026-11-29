@@ -32,7 +32,7 @@ test('every configured world-capital image path resolves to a real file', () => 
 test('all manually uploaded world-capital photos are discovered despite filename differences', () => {
   for (const filename of uploadedCapitalImages) {
     assert.ok(imageFiles.includes(filename), `Expected uploaded file images/${filename}`);
-    const stem = filename.replace(/\\.[^.]+$/, '');
+    const stem = filename.replace(/\.[^.]+$/, '');
     const city = cities.find(item => normalizeImageName(item.slug) === normalizeImageName(stem));
     assert.ok(city, `No world-capital record matches ${filename}`);
     assert.equal(resolveCityImage(city, imageFiles), 'images/' + filename, `Resolver failed for ${filename}`);
