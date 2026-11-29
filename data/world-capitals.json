@@ -23,7 +23,7 @@
     "longitude": -8.0029,
     "countryCode": "ML",
     "countryPhone": "+223",
-    "countryImages": "/today-weather/images/bamako.jpg"
+    "countryImages": "/today-weather/images/Bamako.jpg"
   },
   {
     "continent": "africa",
@@ -49,7 +49,7 @@
     "longitude": 7.3986,
     "countryCode": "NG",
     "countryPhone": "+234",
-    "countryImages": "/today-weather/images/abuja.jpg"
+    "countryImages": "/today-weather/images/Abuja.jpg"
   },
   {
     "continent": "africa",
@@ -62,7 +62,7 @@
     "longitude": -0.187,
     "countryCode": "GH",
     "countryPhone": "+233",
-    "countryImages": "/today-weather/images/accra.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -75,7 +75,7 @@
     "longitude": -5.2893,
     "countryCode": "CI",
     "countryPhone": "+225",
-    "countryImages": "/today-weather/images/yamoussoukro.jpg"
+    "countryImages": "/today-weather/images/Yamoussoukro.jpg"
   },
   {
     "continent": "africa",
@@ -88,7 +88,7 @@
     "longitude": -1.5197,
     "countryCode": "BF",
     "countryPhone": "+226",
-    "countryImages": "/today-weather/images/ouagadougou.jpg"
+    "countryImages": "/today-weather/images/Ouagadougou.jpg"
   },
   {
     "continent": "africa",
@@ -101,7 +101,7 @@
     "longitude": 15.0557,
     "countryCode": "TD",
     "countryPhone": "+235",
-    "countryImages": "/today-weather/images/ndjamena.jpg"
+    "countryImages": "/today-weather/images/N'Djamena.jpg"
   },
   {
     "continent": "africa",
@@ -114,7 +114,7 @@
     "longitude": 31.5713,
     "countryCode": "SS",
     "countryPhone": "+211",
-    "countryImages": "/today-weather/images/juba.jpg"
+    "countryImages": "/today-weather/images/Juba.jpg"
   },
   {
     "continent": "africa",
@@ -127,7 +127,7 @@
     "longitude": 38.7578,
     "countryCode": "ET",
     "countryPhone": "+251",
-    "countryImages": "/today-weather/images/addis-ababa.jpg"
+    "countryImages": "/today-weather/images/Addis Ababa.jpg"
   },
   {
     "continent": "africa",
@@ -140,7 +140,7 @@
     "longitude": 36.8219,
     "countryCode": "KE",
     "countryPhone": "+254",
-    "countryImages": "/today-weather/images/nairobi.jpg"
+    "countryImages": "/today-weather/images/Nairobi.jpg"
   },
   {
     "continent": "africa",
@@ -153,7 +153,7 @@
     "longitude": 32.5825,
     "countryCode": "UG",
     "countryPhone": "+256",
-    "countryImages": "/today-weather/images/kampala.jpg"
+    "countryImages": "/today-weather/images/Kampala.jpg"
   },
   {
     "continent": "africa",
@@ -166,7 +166,7 @@
     "longitude": 30.0619,
     "countryCode": "RW",
     "countryPhone": "+250",
-    "countryImages": "/today-weather/images/kigali.jpg"
+    "countryImages": "/today-weather/images/Kigali.jpg"
   },
   {
     "continent": "africa",
@@ -179,7 +179,7 @@
     "longitude": 35.7516,
     "countryCode": "TZ",
     "countryPhone": "+255",
-    "countryImages": "/today-weather/images/dodoma.jpg"
+    "countryImages": "/today-weather/images/Dodoma.jpg"
   },
   {
     "continent": "africa",
@@ -192,7 +192,7 @@
     "longitude": 28.3228,
     "countryCode": "ZM",
     "countryPhone": "+260",
-    "countryImages": "/today-weather/images/lusaka.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -205,7 +205,7 @@
     "longitude": 31.0335,
     "countryCode": "ZW",
     "countryPhone": "+263",
-    "countryImages": "/today-weather/images/harare.jpg"
+    "countryImages": "/today-weather/images/Harare.jpg"
   },
   {
     "continent": "africa",
@@ -218,7 +218,7 @@
     "longitude": 32.5732,
     "countryCode": "MZ",
     "countryPhone": "+258",
-    "countryImages": "/today-weather/images/maputo.jpg"
+    "countryImages": "/today-weather/images/Maputo.jpg"
   },
   {
     "continent": "africa",
@@ -231,7 +231,7 @@
     "longitude": 17.0658,
     "countryCode": "NA",
     "countryPhone": "+264",
-    "countryImages": "/today-weather/images/windhoek.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -244,7 +244,7 @@
     "longitude": 25.9231,
     "countryCode": "BW",
     "countryPhone": "+267",
-    "countryImages": "/today-weather/images/gaborone.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -257,7 +257,7 @@
     "longitude": 13.2894,
     "countryCode": "AO",
     "countryPhone": "+244",
-    "countryImages": "/today-weather/images/luanda.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -270,7 +270,7 @@
     "longitude": 15.2663,
     "countryCode": "CD",
     "countryPhone": "+243",
-    "countryImages": "/today-weather/images/kinshasa.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -283,7 +283,7 @@
     "longitude": 15.2429,
     "countryCode": "CG",
     "countryPhone": "+242",
-    "countryImages": "/today-weather/images/brazzaville.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -296,7 +296,7 @@
     "longitude": 9.4673,
     "countryCode": "GA",
     "countryPhone": "+241",
-    "countryImages": "/today-weather/images/libreville.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -309,7 +309,7 @@
     "longitude": 47.5079,
     "countryCode": "MG",
     "countryPhone": "+261",
-    "countryImages": "/today-weather/images/antananarivo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -322,7 +322,7 @@
     "longitude": 55.4513,
     "countryCode": "SC",
     "countryPhone": "+248",
-    "countryImages": "/today-weather/images/victoria.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -335,7 +335,7 @@
     "longitude": 57.5012,
     "countryCode": "MU",
     "countryPhone": "+230",
-    "countryImages": "/today-weather/images/port-louis.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -348,7 +348,7 @@
     "longitude": 2.3522,
     "countryCode": "FR",
     "countryPhone": "+33",
-    "countryImages": "/today-weather/images/paris.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -361,7 +361,7 @@
     "longitude": 13.405,
     "countryCode": "DE",
     "countryPhone": "+49",
-    "countryImages": "/today-weather/images/berlin.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -374,7 +374,7 @@
     "longitude": 12.4964,
     "countryCode": "IT",
     "countryPhone": "+39",
-    "countryImages": "/today-weather/images/rome.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -387,7 +387,7 @@
     "longitude": -3.7038,
     "countryCode": "ES",
     "countryPhone": "+34",
-    "countryImages": "/today-weather/images/madrid.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -400,7 +400,7 @@
     "longitude": -0.1276,
     "countryCode": "GB",
     "countryPhone": "+44",
-    "countryImages": "/today-weather/images/london.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -413,7 +413,7 @@
     "longitude": -9.1393,
     "countryCode": "PT",
     "countryPhone": "+351",
-    "countryImages": "/today-weather/images/lisbon.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -426,7 +426,7 @@
     "longitude": 4.3517,
     "countryCode": "BE",
     "countryPhone": "+32",
-    "countryImages": "/today-weather/images/brussels.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -439,7 +439,7 @@
     "longitude": 4.9041,
     "countryCode": "NL",
     "countryPhone": "+31",
-    "countryImages": "/today-weather/images/amsterdam.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -452,7 +452,7 @@
     "longitude": 7.4474,
     "countryCode": "CH",
     "countryPhone": "+41",
-    "countryImages": "/today-weather/images/bern.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -465,7 +465,7 @@
     "longitude": 16.3738,
     "countryCode": "AT",
     "countryPhone": "+43",
-    "countryImages": "/today-weather/images/vienna.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -478,7 +478,7 @@
     "longitude": 23.7275,
     "countryCode": "GR",
     "countryPhone": "+30",
-    "countryImages": "/today-weather/images/athens.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -491,7 +491,7 @@
     "longitude": 18.0686,
     "countryCode": "SE",
     "countryPhone": "+46",
-    "countryImages": "/today-weather/images/stockholm.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -504,7 +504,7 @@
     "longitude": 10.7522,
     "countryCode": "NO",
     "countryPhone": "+47",
-    "countryImages": "/today-weather/images/oslo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -517,7 +517,7 @@
     "longitude": 12.5683,
     "countryCode": "DK",
     "countryPhone": "+45",
-    "countryImages": "/today-weather/images/copenhagen.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -530,7 +530,7 @@
     "longitude": 24.9384,
     "countryCode": "FI",
     "countryPhone": "+358",
-    "countryImages": "/today-weather/images/helsinki.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -543,7 +543,7 @@
     "longitude": -21.9426,
     "countryCode": "IS",
     "countryPhone": "+354",
-    "countryImages": "/today-weather/images/reykjavik.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -556,7 +556,7 @@
     "longitude": 21.0122,
     "countryCode": "PL",
     "countryPhone": "+48",
-    "countryImages": "/today-weather/images/warsaw.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -569,7 +569,7 @@
     "longitude": 14.4378,
     "countryCode": "CZ",
     "countryPhone": "+420",
-    "countryImages": "/today-weather/images/prague.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -582,7 +582,7 @@
     "longitude": 19.0402,
     "countryCode": "HU",
     "countryPhone": "+36",
-    "countryImages": "/today-weather/images/budapest.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -595,7 +595,7 @@
     "longitude": 26.1025,
     "countryCode": "RO",
     "countryPhone": "+40",
-    "countryImages": "/today-weather/images/bucharest.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -608,7 +608,7 @@
     "longitude": 23.3219,
     "countryCode": "BG",
     "countryPhone": "+359",
-    "countryImages": "/today-weather/images/sofia.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -621,7 +621,7 @@
     "longitude": 15.9819,
     "countryCode": "HR",
     "countryPhone": "+385",
-    "countryImages": "/today-weather/images/zagreb.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -634,7 +634,7 @@
     "longitude": 20.4489,
     "countryCode": "RS",
     "countryPhone": "+381",
-    "countryImages": "/today-weather/images/belgrade.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -647,7 +647,7 @@
     "longitude": 30.5234,
     "countryCode": "UA",
     "countryPhone": "+380",
-    "countryImages": "/today-weather/images/kyiv.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -660,7 +660,7 @@
     "longitude": 37.6173,
     "countryCode": "RU",
     "countryPhone": "+7",
-    "countryImages": "/today-weather/images/moscow.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -673,7 +673,7 @@
     "longitude": -6.2603,
     "countryCode": "IE",
     "countryPhone": "+353",
-    "countryImages": "/today-weather/images/dublin.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -686,7 +686,7 @@
     "longitude": 19.8187,
     "countryCode": "AL",
     "countryPhone": "+355",
-    "countryImages": "/today-weather/images/tirana.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -699,7 +699,7 @@
     "longitude": 18.4131,
     "countryCode": "BA",
     "countryPhone": "+387",
-    "countryImages": "/today-weather/images/sarajevo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -712,7 +712,7 @@
     "longitude": 17.1077,
     "countryCode": "SK",
     "countryPhone": "+421",
-    "countryImages": "/today-weather/images/bratislava.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -725,7 +725,7 @@
     "longitude": 14.5058,
     "countryCode": "SI",
     "countryPhone": "+386",
-    "countryImages": "/today-weather/images/ljubljana.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -738,7 +738,7 @@
     "longitude": 25.2797,
     "countryCode": "LT",
     "countryPhone": "+370",
-    "countryImages": "/today-weather/images/vilnius.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -751,7 +751,7 @@
     "longitude": 24.1052,
     "countryCode": "LV",
     "countryPhone": "+371",
-    "countryImages": "/today-weather/images/riga.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -764,7 +764,7 @@
     "longitude": 24.7536,
     "countryCode": "EE",
     "countryPhone": "+372",
-    "countryImages": "/today-weather/images/tallinn.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -777,7 +777,7 @@
     "longitude": 33.3823,
     "countryCode": "CY",
     "countryPhone": "+357",
-    "countryImages": "/today-weather/images/nicosia.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -790,7 +790,7 @@
     "longitude": 6.1319,
     "countryCode": "LU",
     "countryPhone": "+352",
-    "countryImages": "/today-weather/images/luxembourg.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -803,7 +803,7 @@
     "longitude": 14.5141,
     "countryCode": "MT",
     "countryPhone": "+356",
-    "countryImages": "/today-weather/images/valletta.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -816,7 +816,7 @@
     "longitude": 28.8638,
     "countryCode": "MD",
     "countryPhone": "+373",
-    "countryImages": "/today-weather/images/chisinau.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -829,7 +829,7 @@
     "longitude": 19.2594,
     "countryCode": "ME",
     "countryPhone": "+382",
-    "countryImages": "/today-weather/images/podgorica.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -842,7 +842,7 @@
     "longitude": 21.4254,
     "countryCode": "MK",
     "countryPhone": "+389",
-    "countryImages": "/today-weather/images/skopje.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -855,7 +855,7 @@
     "longitude": 51.389,
     "countryCode": "IR",
     "countryPhone": "+98",
-    "countryImages": "/today-weather/images/tehran.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -868,7 +868,7 @@
     "longitude": 32.8597,
     "countryCode": "TR",
     "countryPhone": "+90",
-    "countryImages": "/today-weather/images/ankara.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -881,7 +881,7 @@
     "longitude": 69.2075,
     "countryCode": "AF",
     "countryPhone": "+93",
-    "countryImages": "/today-weather/images/kabul.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -894,7 +894,7 @@
     "longitude": 73.0479,
     "countryCode": "PK",
     "countryPhone": "+92",
-    "countryImages": "/today-weather/images/islamabad.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -907,7 +907,7 @@
     "longitude": 77.209,
     "countryCode": "IN",
     "countryPhone": "+91",
-    "countryImages": "/today-weather/images/new-delhi.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -920,7 +920,7 @@
     "longitude": 90.4125,
     "countryCode": "BD",
     "countryPhone": "+880",
-    "countryImages": "/today-weather/images/dhaka.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -933,7 +933,7 @@
     "longitude": 85.324,
     "countryCode": "NP",
     "countryPhone": "+977",
-    "countryImages": "/today-weather/images/kathmandu.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -946,7 +946,7 @@
     "longitude": 89.639,
     "countryCode": "BT",
     "countryPhone": "+975",
-    "countryImages": "/today-weather/images/thimphu.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -959,7 +959,7 @@
     "longitude": 116.4074,
     "countryCode": "CN",
     "countryPhone": "+86",
-    "countryImages": "/today-weather/images/beijing.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -972,7 +972,7 @@
     "longitude": 139.6503,
     "countryCode": "JP",
     "countryPhone": "+81",
-    "countryImages": "/today-weather/images/tokyo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -985,7 +985,7 @@
     "longitude": 126.978,
     "countryCode": "KR",
     "countryPhone": "+82",
-    "countryImages": "/today-weather/images/seoul.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -998,7 +998,7 @@
     "longitude": 125.7625,
     "countryCode": "KP",
     "countryPhone": "+850",
-    "countryImages": "/today-weather/images/pyongyang.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1011,7 +1011,7 @@
     "longitude": 106.9057,
     "countryCode": "MN",
     "countryPhone": "+976",
-    "countryImages": "/today-weather/images/ulaanbaatar.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1024,7 +1024,7 @@
     "longitude": 100.5018,
     "countryCode": "TH",
     "countryPhone": "+66",
-    "countryImages": "/today-weather/images/bangkok.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1037,7 +1037,7 @@
     "longitude": 105.8342,
     "countryCode": "VN",
     "countryPhone": "+84",
-    "countryImages": "/today-weather/images/hanoi.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1050,7 +1050,7 @@
     "longitude": 104.9282,
     "countryCode": "KH",
     "countryPhone": "+855",
-    "countryImages": "/today-weather/images/phnom-penh.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1063,7 +1063,7 @@
     "longitude": 102.6331,
     "countryCode": "LA",
     "countryPhone": "+856",
-    "countryImages": "/today-weather/images/vientiane.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1076,7 +1076,7 @@
     "longitude": 101.6869,
     "countryCode": "MY",
     "countryPhone": "+60",
-    "countryImages": "/today-weather/images/kuala-lumpur.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1089,7 +1089,7 @@
     "longitude": 103.8198,
     "countryCode": "SG",
     "countryPhone": "+65",
-    "countryImages": "/today-weather/images/singapore.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1102,7 +1102,7 @@
     "longitude": 106.8456,
     "countryCode": "ID",
     "countryPhone": "+62",
-    "countryImages": "/today-weather/images/jakarta.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1115,7 +1115,7 @@
     "longitude": 120.9842,
     "countryCode": "PH",
     "countryPhone": "+63",
-    "countryImages": "/today-weather/images/manila.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1128,7 +1128,7 @@
     "longitude": 114.9398,
     "countryCode": "BN",
     "countryPhone": "+673",
-    "countryImages": "/today-weather/images/bandar-seri-begawan.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1141,7 +1141,7 @@
     "longitude": 71.4491,
     "countryCode": "KZ",
     "countryPhone": "+7",
-    "countryImages": "/today-weather/images/astana.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1154,7 +1154,7 @@
     "longitude": 69.2401,
     "countryCode": "UZ",
     "countryPhone": "+998",
-    "countryImages": "/today-weather/images/tashkent.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1167,7 +1167,7 @@
     "longitude": 74.5698,
     "countryCode": "KG",
     "countryPhone": "+996",
-    "countryImages": "/today-weather/images/bishkek.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1180,7 +1180,7 @@
     "longitude": 68.787,
     "countryCode": "TJ",
     "countryPhone": "+992",
-    "countryImages": "/today-weather/images/dushanbe.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1193,7 +1193,7 @@
     "longitude": 58.3261,
     "countryCode": "TM",
     "countryPhone": "+993",
-    "countryImages": "/today-weather/images/ashgabat.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1206,7 +1206,7 @@
     "longitude": 49.8671,
     "countryCode": "AZ",
     "countryPhone": "+994",
-    "countryImages": "/today-weather/images/baku.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1219,7 +1219,7 @@
     "longitude": 44.4991,
     "countryCode": "AM",
     "countryPhone": "+374",
-    "countryImages": "/today-weather/images/yerevan.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1232,7 +1232,7 @@
     "longitude": 44.8271,
     "countryCode": "GE",
     "countryPhone": "+995",
-    "countryImages": "/today-weather/images/tbilisi.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1245,7 +1245,7 @@
     "longitude": -77.0369,
     "countryCode": "US",
     "countryPhone": "+1",
-    "countryImages": "/today-weather/images/washington-dc.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1258,7 +1258,7 @@
     "longitude": -75.6972,
     "countryCode": "CA",
     "countryPhone": "+1",
-    "countryImages": "/today-weather/images/ottawa.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1271,7 +1271,7 @@
     "longitude": -99.1332,
     "countryCode": "MX",
     "countryPhone": "+52",
-    "countryImages": "/today-weather/images/mexico-city.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1284,7 +1284,7 @@
     "longitude": -90.5069,
     "countryCode": "GT",
     "countryPhone": "+502",
-    "countryImages": "/today-weather/images/guatemala-city.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1297,7 +1297,7 @@
     "longitude": -88.759,
     "countryCode": "BZ",
     "countryPhone": "+501",
-    "countryImages": "/today-weather/images/belmopan.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1310,7 +1310,7 @@
     "longitude": -87.1921,
     "countryCode": "HN",
     "countryPhone": "+504",
-    "countryImages": "/today-weather/images/tegucigalpa.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1323,7 +1323,7 @@
     "longitude": -89.2182,
     "countryCode": "SV",
     "countryPhone": "+503",
-    "countryImages": "/today-weather/images/san-salvador.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1336,7 +1336,7 @@
     "longitude": -86.2362,
     "countryCode": "NI",
     "countryPhone": "+505",
-    "countryImages": "/today-weather/images/managua.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1349,7 +1349,7 @@
     "longitude": -84.0907,
     "countryCode": "CR",
     "countryPhone": "+506",
-    "countryImages": "/today-weather/images/san-jose.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1362,7 +1362,7 @@
     "longitude": -79.5199,
     "countryCode": "PA",
     "countryPhone": "+507",
-    "countryImages": "/today-weather/images/panama-city.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1375,7 +1375,7 @@
     "longitude": -82.3666,
     "countryCode": "CU",
     "countryPhone": "+53",
-    "countryImages": "/today-weather/images/havana.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1388,7 +1388,7 @@
     "longitude": -76.7936,
     "countryCode": "JM",
     "countryPhone": "+1-876",
-    "countryImages": "/today-weather/images/kingston.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1401,7 +1401,7 @@
     "longitude": -72.3074,
     "countryCode": "HT",
     "countryPhone": "+509",
-    "countryImages": "/today-weather/images/port-au-prince.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1414,7 +1414,7 @@
     "longitude": -69.9312,
     "countryCode": "DO",
     "countryPhone": "+1-809",
-    "countryImages": "/today-weather/images/santo-domingo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1427,7 +1427,7 @@
     "longitude": -77.3504,
     "countryCode": "BS",
     "countryPhone": "+1-242",
-    "countryImages": "/today-weather/images/nassau.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1440,7 +1440,7 @@
     "longitude": -59.6167,
     "countryCode": "BB",
     "countryPhone": "+1-246",
-    "countryImages": "/today-weather/images/bridgetown.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1453,7 +1453,7 @@
     "longitude": -61.5019,
     "countryCode": "TT",
     "countryPhone": "+1-868",
-    "countryImages": "/today-weather/images/port-of-spain.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1466,7 +1466,7 @@
     "longitude": -74.0721,
     "countryCode": "CO",
     "countryPhone": "+57",
-    "countryImages": "/today-weather/images/bogota.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1479,7 +1479,7 @@
     "longitude": -66.9036,
     "countryCode": "VE",
     "countryPhone": "+58",
-    "countryImages": "/today-weather/images/caracas.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1492,7 +1492,7 @@
     "longitude": -78.4678,
     "countryCode": "EC",
     "countryPhone": "+593",
-    "countryImages": "/today-weather/images/quito.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1505,7 +1505,7 @@
     "longitude": -77.0428,
     "countryCode": "PE",
     "countryPhone": "+51",
-    "countryImages": "/today-weather/images/lima.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1518,7 +1518,7 @@
     "longitude": -65.2619,
     "countryCode": "BO",
     "countryPhone": "+591",
-    "countryImages": "/today-weather/images/sucre.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1531,7 +1531,7 @@
     "longitude": -70.6693,
     "countryCode": "CL",
     "countryPhone": "+56",
-    "countryImages": "/today-weather/images/santiago.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1544,7 +1544,7 @@
     "longitude": -58.3816,
     "countryCode": "AR",
     "countryPhone": "+54",
-    "countryImages": "/today-weather/images/buenos-aires.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1557,7 +1557,7 @@
     "longitude": -56.1645,
     "countryCode": "UY",
     "countryPhone": "+598",
-    "countryImages": "/today-weather/images/montevideo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1570,7 +1570,7 @@
     "longitude": -57.5759,
     "countryCode": "PY",
     "countryPhone": "+595",
-    "countryImages": "/today-weather/images/asuncion.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1583,7 +1583,7 @@
     "longitude": -47.8828,
     "countryCode": "BR",
     "countryPhone": "+55",
-    "countryImages": "/today-weather/images/brasilia.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1596,7 +1596,7 @@
     "longitude": -58.1551,
     "countryCode": "GY",
     "countryPhone": "+592",
-    "countryImages": "/today-weather/images/georgetown.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1609,7 +1609,7 @@
     "longitude": -55.2038,
     "countryCode": "SR",
     "countryPhone": "+597",
-    "countryImages": "/today-weather/images/paramaribo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1622,7 +1622,7 @@
     "longitude": 2.6289,
     "countryCode": "BJ",
     "countryPhone": "+229",
-    "countryImages": "/today-weather/images/porto-novo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1635,7 +1635,7 @@
     "longitude": 1.2254,
     "countryCode": "TG",
     "countryPhone": "+228",
-    "countryImages": "/today-weather/images/lome.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1648,7 +1648,7 @@
     "longitude": -13.5784,
     "countryCode": "GN",
     "countryPhone": "+224",
-    "countryImages": "/today-weather/images/conakry.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1661,7 +1661,7 @@
     "longitude": -15.617,
     "countryCode": "GW",
     "countryPhone": "+245",
-    "countryImages": "/today-weather/images/bissau.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1674,7 +1674,7 @@
     "longitude": -13.2317,
     "countryCode": "SL",
     "countryPhone": "+232",
-    "countryImages": "/today-weather/images/freetown.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1687,7 +1687,7 @@
     "longitude": -10.7969,
     "countryCode": "LR",
     "countryPhone": "+231",
-    "countryImages": "/today-weather/images/monrovia.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1700,7 +1700,7 @@
     "longitude": -16.579,
     "countryCode": "GM",
     "countryPhone": "+220",
-    "countryImages": "/today-weather/images/banjul.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1713,7 +1713,7 @@
     "longitude": -23.5133,
     "countryCode": "CV",
     "countryPhone": "+238",
-    "countryImages": "/today-weather/images/praia.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1726,7 +1726,7 @@
     "longitude": 6.7273,
     "countryCode": "ST",
     "countryPhone": "+239",
-    "countryImages": "/today-weather/images/sao-tome.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1739,7 +1739,7 @@
     "longitude": 8.7741,
     "countryCode": "GQ",
     "countryPhone": "+240",
-    "countryImages": "/today-weather/images/malabo.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1752,7 +1752,7 @@
     "longitude": 18.5582,
     "countryCode": "CF",
     "countryPhone": "+236",
-    "countryImages": "/today-weather/images/bangui.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1765,7 +1765,7 @@
     "longitude": 11.5021,
     "countryCode": "CM",
     "countryPhone": "+237",
-    "countryImages": "/today-weather/images/yaounde.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1778,7 +1778,7 @@
     "longitude": 29.9308,
     "countryCode": "BI",
     "countryPhone": "+257",
-    "countryImages": "/today-weather/images/gitega.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1791,7 +1791,7 @@
     "longitude": 33.7741,
     "countryCode": "MW",
     "countryPhone": "+265",
-    "countryImages": "/today-weather/images/lilongwe.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1804,7 +1804,7 @@
     "longitude": 27.4869,
     "countryCode": "LS",
     "countryPhone": "+266",
-    "countryImages": "/today-weather/images/maseru.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1817,7 +1817,7 @@
     "longitude": 31.1367,
     "countryCode": "SZ",
     "countryPhone": "+268",
-    "countryImages": "/today-weather/images/mbabane.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1830,7 +1830,7 @@
     "longitude": 28.2293,
     "countryCode": "ZA",
     "countryPhone": "+27",
-    "countryImages": "/today-weather/images/pretoria.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -1843,7 +1843,7 @@
     "longitude": 38.9251,
     "countryCode": "ER",
     "countryPhone": "+291",
-    "countryImages": "/today-weather/images/asmara.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -1856,7 +1856,7 @@
     "longitude": 1.5218,
     "countryCode": "AD",
     "countryPhone": "+376",
-    "countryImages": "/today-weather/images/andorra-la-vella.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -1869,7 +1869,7 @@
     "longitude": 27.559,
     "countryCode": "BY",
     "countryPhone": "+375",
-    "countryImages": "/today-weather/images/minsk.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -1882,7 +1882,7 @@
     "longitude": 9.5209,
     "countryCode": "LI",
     "countryPhone": "+423",
-    "countryImages": "/today-weather/images/vaduz.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -1895,7 +1895,7 @@
     "longitude": 7.4246,
     "countryCode": "MC",
     "countryPhone": "+377",
-    "countryImages": "/today-weather/images/monaco.jpg"
+    "countryImages": ""
   },
   {
     "continent": "europe",
@@ -1908,7 +1908,7 @@
     "longitude": 12.4578,
     "countryCode": "SM",
     "countryPhone": "+378",
-    "countryImages": "/today-weather/images/san-marino.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1921,7 +1921,7 @@
     "longitude": 96.0785,
     "countryCode": "MM",
     "countryPhone": "+95",
-    "countryImages": "/today-weather/images/naypyidaw.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1934,7 +1934,7 @@
     "longitude": 79.9025,
     "countryCode": "LK",
     "countryPhone": "+94",
-    "countryImages": "/today-weather/images/sri-jayawardenepura-kotte.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1947,7 +1947,7 @@
     "longitude": 73.5093,
     "countryCode": "MV",
     "countryPhone": "+960",
-    "countryImages": "/today-weather/images/male.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1960,7 +1960,7 @@
     "longitude": 125.5603,
     "countryCode": "TL",
     "countryPhone": "+670",
-    "countryImages": "/today-weather/images/dili.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1973,7 +1973,7 @@
     "longitude": 35.2137,
     "countryCode": "IL",
     "countryPhone": "+972",
-    "countryImages": "/today-weather/images/jerusalem.jpg"
+    "countryImages": ""
   },
   {
     "continent": "asia",
@@ -1986,7 +1986,7 @@
     "longitude": 121.5654,
     "countryCode": "TW",
     "countryPhone": "+886",
-    "countryImages": "/today-weather/images/taipei.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -1999,7 +1999,7 @@
     "longitude": -61.8468,
     "countryCode": "AG",
     "countryPhone": "+1-268",
-    "countryImages": "/today-weather/images/saint-johns.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -2012,7 +2012,7 @@
     "longitude": -62.7177,
     "countryCode": "KN",
     "countryPhone": "+1-869",
-    "countryImages": "/today-weather/images/basseterre.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -2025,7 +2025,7 @@
     "longitude": -61.3881,
     "countryCode": "DM",
     "countryPhone": "+1-767",
-    "countryImages": "/today-weather/images/roseau.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -2038,7 +2038,7 @@
     "longitude": -61.7488,
     "countryCode": "GD",
     "countryPhone": "+1-473",
-    "countryImages": "/today-weather/images/st-georges.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -2051,7 +2051,7 @@
     "longitude": -60.9875,
     "countryCode": "LC",
     "countryPhone": "+1-758",
-    "countryImages": "/today-weather/images/castries.jpg"
+    "countryImages": ""
   },
   {
     "continent": "america",
@@ -2064,7 +2064,7 @@
     "longitude": -61.2248,
     "countryCode": "VC",
     "countryPhone": "+1-784",
-    "countryImages": "/today-weather/images/kingstown.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -2090,7 +2090,7 @@
     "longitude": 43.1456,
     "countryCode": "DJ",
     "countryPhone": "+253",
-    "countryImages": "/today-weather/images/djibouti.jpg"
+    "countryImages": "/today-weather/images/djibouti.webp"
   },
   {
     "continent": "africa",
@@ -2129,7 +2129,7 @@
     "longitude": -6.8416,
     "countryCode": "MA",
     "countryPhone": "+212",
-    "countryImages": "/today-weather/images/rabat.jpg"
+    "countryImages": "/today-weather/images/rabat.webp"
   },
   {
     "continent": "africa",
@@ -2168,7 +2168,7 @@
     "longitude": 32.5599,
     "countryCode": "SD",
     "countryPhone": "+249",
-    "countryImages": "/today-weather/images/khartoum.jpg"
+    "countryImages": "/today-weather/images/khartoum.webp"
   },
   {
     "continent": "africa",
@@ -2194,7 +2194,7 @@
     "longitude": 54.3773,
     "countryCode": "AE",
     "countryPhone": "+971",
-    "countryImages": "/today-weather/images/abu-dhabi.jpg"
+    "countryImages": "/today-weather/images/abu-dhabi.webp"
   },
   {
     "continent": "asia",
@@ -2207,7 +2207,7 @@
     "longitude": 50.586,
     "countryCode": "BH",
     "countryPhone": "+973",
-    "countryImages": "/today-weather/images/manama.jpg"
+    "countryImages": "/today-weather/images/manama.webp"
   },
   {
     "continent": "asia",
@@ -2220,7 +2220,7 @@
     "longitude": 44.3661,
     "countryCode": "IQ",
     "countryPhone": "+964",
-    "countryImages": "/today-weather/images/baghdad.jpg"
+    "countryImages": "/today-weather/images/baghdad.webp"
   },
   {
     "continent": "asia",
@@ -2246,7 +2246,7 @@
     "longitude": 47.9774,
     "countryCode": "KW",
     "countryPhone": "+965",
-    "countryImages": "/today-weather/images/kuwait-city.jpg"
+    "countryImages": "/today-weather/images/kuwait-city.webp"
   },
   {
     "continent": "asia",
@@ -2259,7 +2259,7 @@
     "longitude": 35.5018,
     "countryCode": "LB",
     "countryPhone": "+961",
-    "countryImages": "/today-weather/images/beirut.jpg"
+    "countryImages": "/today-weather/images/beirut.webp"
   },
   {
     "continent": "asia",
@@ -2285,7 +2285,7 @@
     "longitude": 51.531,
     "countryCode": "QA",
     "countryPhone": "+974",
-    "countryImages": "/today-weather/images/doha.jpg"
+    "countryImages": "/today-weather/images/doha.webp"
   },
   {
     "continent": "asia",
@@ -2324,7 +2324,7 @@
     "longitude": 44.191,
     "countryCode": "YE",
     "countryPhone": "+967",
-    "countryImages": "/today-weather/images/sanaa.jpg"
+    "countryImages": "/today-weather/images/sanaa.webp"
   },
   {
     "continent": "asia",
@@ -2350,7 +2350,7 @@
     "longitude": 12.4539,
     "countryCode": "VA",
     "countryPhone": "+39",
-    "countryImages": "/today-weather/images/vatican-city.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2363,7 +2363,7 @@
     "longitude": 149.13,
     "countryCode": "AU",
     "countryPhone": "+61",
-    "countryImages": "/today-weather/images/canberra.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2376,7 +2376,7 @@
     "longitude": 178.4501,
     "countryCode": "FJ",
     "countryPhone": "+679",
-    "countryImages": "/today-weather/images/suva.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2389,7 +2389,7 @@
     "longitude": 158.1611,
     "countryCode": "FM",
     "countryPhone": "+691",
-    "countryImages": "/today-weather/images/palikir.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2402,7 +2402,7 @@
     "longitude": 173.0323,
     "countryCode": "KI",
     "countryPhone": "+686",
-    "countryImages": "/today-weather/images/south-tarawa.jpg"
+    "countryImages": ""
   },
   {
     "continent": "africa",
@@ -2415,7 +2415,7 @@
     "longitude": 43.2473,
     "countryCode": "KM",
     "countryPhone": "+269",
-    "countryImages": "/today-weather/images/moroni.jpg"
+    "countryImages": "/today-weather/images/moroni.webp"
   },
   {
     "continent": "oceania",
@@ -2428,7 +2428,7 @@
     "longitude": 171.3803,
     "countryCode": "MH",
     "countryPhone": "+692",
-    "countryImages": "/today-weather/images/majuro.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2441,7 +2441,7 @@
     "longitude": 166.9209,
     "countryCode": "NR",
     "countryPhone": "+674",
-    "countryImages": "/today-weather/images/yaren.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2454,7 +2454,7 @@
     "longitude": 174.7762,
     "countryCode": "NZ",
     "countryPhone": "+64",
-    "countryImages": "/today-weather/images/wellington.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2467,7 +2467,7 @@
     "longitude": 134.6243,
     "countryCode": "PW",
     "countryPhone": "+680",
-    "countryImages": "/today-weather/images/ngerulmud.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2480,7 +2480,7 @@
     "longitude": 159.9729,
     "countryCode": "SB",
     "countryPhone": "+677",
-    "countryImages": "/today-weather/images/honiara.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2493,7 +2493,7 @@
     "longitude": -175.2049,
     "countryCode": "TO",
     "countryPhone": "+676",
-    "countryImages": "/today-weather/images/nukualofa.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2506,7 +2506,7 @@
     "longitude": 179.1962,
     "countryCode": "TV",
     "countryPhone": "+688",
-    "countryImages": "/today-weather/images/funafuti.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2519,7 +2519,7 @@
     "longitude": 168.3273,
     "countryCode": "VU",
     "countryPhone": "+678",
-    "countryImages": "/today-weather/images/port-vila.jpg"
+    "countryImages": ""
   },
   {
     "continent": "oceania",
@@ -2532,6 +2532,6 @@
     "longitude": -171.7514,
     "countryCode": "WS",
     "countryPhone": "+685",
-    "countryImages": "/today-weather/images/apia.jpg"
+    "countryImages": ""
   }
 ]
