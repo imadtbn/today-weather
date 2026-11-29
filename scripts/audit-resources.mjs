@@ -57,8 +57,9 @@ let missingResources = [];
 
 for (const file of htmlFiles) {
   const html = readFileSync(file, 'utf8');
-  for (const match of html.matchAll(/<img\b[^>]*\b(?:src|data-src)=["']([^"']+)["']/gi)) {
-    const target = localResourcePath(match[1], file);
+  for (const match of html.matchAll(/<img\b[^>]*\b(?:src|data-src)=(?:"([^"]+)"|'([^']+)')/gi)) {
+    const raw = match[1] ?? match[2];
+    const target = localResourcePath(raw, file);
     if (!target) continue;
     imageReferences++;
     if (!existsSync(target) || !statSync(target).isFile()) missingImages.push(relative(ROOT, file) + ' -> ' + raw);
