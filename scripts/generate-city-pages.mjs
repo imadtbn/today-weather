@@ -54,7 +54,7 @@ for (const item of communeRecords) { if (!communeGroups.has(item.wilayaId)) comm
 const communeUrl = item => SITE + '/weather/algeria/communes/' + item.wilaya.slug + '/' + encodeURIComponent(item.slug) + '/';
 const communePath = item => BASE + '/weather/algeria/communes/' + item.wilaya.slug + '/' + encodeURIComponent(item.slug) + '/';
 
-const availableImageFiles = readdirSync(join(ROOT, 'images')).filter(name => /\\.(?:avif|gif|jpe?g|png|webp)$/i.test(name));
+const availableImageFiles = readdirSync(join(ROOT, 'images')).filter(name => /\.(?:avif|gif|jpe?g|png|webp)$/i.test(name));
 function imagePath(city) {
   const local = resolveCityImage(city, availableImageFiles);
   if (local && existsSync(join(ROOT, local))) {
