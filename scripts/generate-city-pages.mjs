@@ -1,5 +1,6 @@
-import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
+import { resolveCityImage } from './world-capital-images.mjs';
 import { fileURLToPath } from 'node:url';
 import { pageGraph, collectionGraph } from './seo-schema.mjs';
 import { auditCommuneSource, buildCommuneWeatherRecord } from './communes-data.mjs';
@@ -53,13 +54,13 @@ for (const item of communeRecords) { if (!communeGroups.has(item.wilayaId)) comm
 const communeUrl = item => SITE + '/weather/algeria/communes/' + item.wilaya.slug + '/' + encodeURIComponent(item.slug) + '/';
 const communePath = item => BASE + '/weather/algeria/communes/' + item.wilaya.slug + '/' + encodeURIComponent(item.slug) + '/';
 
+const availableImageFiles = readdirSync(join(ROOT, 'images')).filter(name => /\.(?:avif|gif|jpe?g|png|webp)$/i.test(name));
 function imagePath(city) {
-  const raw = String(city.countryImages || '').replace(/^\/+/, '');
-  const local = raw.startsWith('today-weather/') ? raw.slice('today-weather/'.length) : raw;
-  const optimized = local.replace(/\.(jpe?g)$/i, '.webp');
-  if (local && existsSync(join(ROOT, optimized))) return BASE + '/' + optimized;
-  if (local && existsSync(join(ROOT, local))) return BASE + '/' + local;
-  missingImages.push({ slug: city.slug, expected: local || 'countryImages not set' });
+  const local = resolveCityImage(city, availableImageFiles);
+  if (local && existsSync(join(ROOT, local))) {
+    return BASE + '/' + local.split('/').map(encodeURIComponent).join('/');
+  }
+  missingImages.push({ slug: city.slug, expected: city.countryImages || city.slug || 'no image key' });
   return `${BASE}/assets/images/icon1.webp`;
 }
 function writePage(path, html) {
