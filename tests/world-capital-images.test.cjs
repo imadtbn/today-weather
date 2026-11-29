@@ -48,6 +48,6 @@ test('future uploads resolve across case, spaces, apostrophes, hyphens and exten
 
 test('missing images are identified for fallback reporting rather than treated as valid paths', () => {
   const missing = cities.filter(city => !resolveCityImage(city, imageFiles));
-  assert.ok(missing.length >= 0);
+  assert.ok(missing.length > 0, 'The audit should surface capitals that still need photos');
   console.log(`World-capital image audit: ${cities.length} cities, ${cities.length - missing.length} matched images, ${missing.length} fallback images`);
 });
