@@ -61,7 +61,7 @@ for (const file of htmlFiles) {
     const target = localResourcePath(match[1], file);
     if (!target) continue;
     imageReferences++;
-    if (!existsSync(target) || !statSync(target).isFile()) missingImages.push(relative(ROOT, file) + ' -> ' + match[1]);
+    if (!existsSync(target) || !statSync(target).isFile()) missingImages.push(relative(ROOT, file) + ' -> ' + raw);
   }
   for (const match of html.matchAll(/<(?:script|link)\b[^>]*\b(?:src|href)=["']([^"']+)["']/gi)) {
     const raw = match[1];
